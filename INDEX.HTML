@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografis Gemini: Desain Pembelajaran Inovatif</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gem-red': '#F94144',
+                        'gem-orange': '#F3722C',
+                        'gem-amber': '#F8961E',
+                        'gem-yellow': '#F9C74F',
+                        'gem-pistachio': '#90BE6D',
+                        'gem-green': '#43AA8B',
+                        'gem-slate': '#577590',
+                        'gem-bg': '#F7F9FB',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .flow-arrow {
+            font-size: 2.5rem;
+            line-height: 1;
+            color: #F8961E;
+            margin: 0 1rem;
+        }
+        @media (max-width: 767px) {
+            .flow-arrow {
+                transform: rotate(90deg);
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gem-bg text-gem-slate font-sans">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-gem-red mb-4">Gemini dalam Desain Pembelajaran Inovatif</h1>
+            <p class="text-lg md:text-xl text-gem-slate max-w-3xl mx-auto">
+                Memahami bagaimana model AI multimodal canggih dari Google dapat menjadi akselerator untuk inovasi kurikulum dan personalisasi pembelajaran.
+            </p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+
+            <section class="lg:col-span-3 bg-white rounded-lg shadow-md p-6 md:p-8">
+                <div class="md:flex md:items-center md:gap-8">
+                    <div class="flex-1 mb-6 md:mb-0">
+                        <h2 class="text-2xl font-bold text-gem-slate mb-4">Apa itu Gemini?</h2>
+                        <p class="mb-4">
+                            Gemini adalah model AI Generatif Multimodal terbesar dan tercanggih dari Google DeepMind.
+                        </p>
+                        <p class="mb-4">
+                            Kekuatan utamanya adalah kemampuannya memahami, beroperasi, dan mengombinasikan berbagai jenis data secara terpadu, termasuk:
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gem-yellow text-gem-slate font-medium px-3 py-1 rounded-full text-sm">Teks</span>
+                            <span class="bg-gem-pistachio text-gem-slate font-medium px-3 py-1 rounded-full text-sm">Gambar</span>
+                            <span class="bg-gem-green text-white font-medium px-3 py-1 rounded-full text-sm">Audio</span>
+                            <span class="bg-gem-orange text-white font-medium px-3 py-1 rounded-full text-sm">Video</span>
+                            <span class="bg-gem-red text-white font-medium px-3 py-1 rounded-full text-sm">Kode</span>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-semibold text-center mb-2">Skalabilitas Model</h3>
+                        <p class="text-center text-sm mb-4">Dirancang untuk berbagai perangkat dan tugas.</p>
+                        <div class="chart-container h-48 md:h-64 max-w-md">
+                            <canvas id="scalabilityChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="lg:col-span-3">
+                <h2 class="text-2xl font-bold text-gem-slate mb-6 text-center">Peran Kunci dalam Pendidikan</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <span class="text-5xl mb-4 block" role="img" aria-label="Roket">🚀</span>
+                        <h3 class="text-xl font-bold text-gem-green mb-2">Akselerator Kreativitas</h3>
+                        <p>Membantu pendidik membuat materi yang menarik dan beragam dengan lebih cepat.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <span class="text-5xl mb-4 block" role="img" aria-label="Otak">🧠</span>
+                        <h3 class="text-xl font-bold text-gem-orange mb-2">Asisten Kognitif</h3>
+                        <p>Mendukung pelajar dalam memahami, menganalisis, dan memecahkan masalah kompleks.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <span class="text-5xl mb-4 block" role="img" aria-label="Target">🎯</span>
+                        <h3 class="text-xl font-bold text-gem-red mb-2">Personalisasi Pembelajaran</h3>
+                        <p>Mendukung pembuatan jalur belajar adaptif yang disesuaikan dengan kebutuhan individu.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="lg:col-span-2 bg-white rounded-lg shadow-md p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gem-slate mb-4">Relevansi Fitur Inti</h2>
+                <p class="mb-4">Bagan radar ini memetakan relevansi fitur-fitur inti Gemini terhadap dua aspek kunci dalam pembelajaran: pemberdayaan pendidik dan dampak langsung pada siswa.</p>
+                <div class="chart-container h-80 md:h-96">
+                    <canvas id="featuresRadarChart"></canvas>
+                </div>
+            </section>
+
+            <section class="lg:col-span-1 bg-white rounded-lg shadow-md p-6 md:p-8 flex flex-col">
+                <h2 class="text-2xl font-bold text-gem-slate mb-4">Pengelola Gem: Alat Bantu Anda</h2>
+                <p class="mb-4 text-sm">Alat bantu spesialis yang dirancang untuk mempercepat tugas-tugas spesifik bagi pendidik dan pelajar.</p>
+                <div class="flex-1 overflow-y-auto max-h-[300px] md:max-h-full pr-2">
+                    <ul class="space-y-4">
+                        <li><strong class="text-gem-green">Storybook:</strong> Membuat buku bergambar kustom untuk menjelaskan konsep.</li>
+                        <li><strong class="text-gem-green">Pencari Ide:</strong> Mendorong brainstorming untuk Proyek Berbasis Masalah (PBL).</li>
+                        <li><strong class="text-gem-green">Konsultan Karier:</strong> Membantu siswa memetakan jalur belajar ke tujuan karier.</li>
+                        <li><strong class="text-gem-green">Partner Coding:</strong> Mendukung belajar mandiri dalam mata pelajaran teknologi dan STEM.</li>
+                        <li><strong class="text-gem-green">Pembimbing Belajar:</strong> Berfungsi sebagai tutor virtual 24/7 untuk personalisasi.</li>
+                        <li><strong class="text-gem-green">Editor Tulisan:</strong> Meningkatkan kualitas penulisan akademik dan laporan.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="lg:col-span-3 bg-white rounded-lg shadow-md p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gem-slate mb-2 text-center">Membuat Prompt Efektif: Metode S-T-A-R</h2>
+                <p class="text-center max-w-2xl mx-auto mb-8">Ikuti alur ini untuk memberikan instruksi yang jelas kepada Gemini, memastikan Anda mendapatkan output yang paling relevan untuk materi pembelajaran Anda.</p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-0">
+                    <div class="bg-gem-slate text-white p-4 rounded-lg shadow-lg text-center w-48">
+                        <span class="text-2xl font-bold block">S</span>
+                        <span class="font-semibold">Set the Role</span>
+                        <p class="text-sm">(Contoh: Tutor Sains)</p>
+                    </div>
+                    <div class="flow-arrow" role="img" aria-label="panah">→</div>
+                    <div class="bg-gem-green text-white p-4 rounded-lg shadow-lg text-center w-48">
+                        <span class="text-2xl font-bold block">T</span>
+                        <span class="font-semibold">Task</span>
+                        <p class="text-sm">(Contoh: Buat 5 soal esai)</p>
+                    </div>
+                    <div class="flow-arrow" role="img" aria-label="panah">→</div>
+                    <div class="bg-gem-amber text-gem-slate p-4 rounded-lg shadow-lg text-center w-48">
+                        <span class="text-2xl font-bold block">A</span>
+                        <span class="font-semibold">Audience</span>
+                        <p class="text-sm">(Contoh: Siswa SMA)</p>
+                    </div>
+                    <div class="flow-arrow" role="img" aria-label="panah">→</div>
+                    <div class="bg-gem-red text-white p-4 rounded-lg shadow-lg text-center w-48">
+                        <span class="text-2xl font-bold block">R</span>
+                        <span class="font-semibold">Restrictions</span>
+                        <p class="text-sm">(Contoh: 300 kata, format)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="lg:col-span-3 bg-white rounded-lg shadow-md p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-gem-slate mb-6 text-center">Integrasi di Luar Google (via API)</h2>
+                <p class="text-center max-w-2xl mx-auto mb-8">Gemini tidak terbatas pada ekosistem Google. Melalui API, kemampuannya dapat ditanamkan ke dalam platform pembelajaran yang sudah Anda gunakan.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                    <div class="w-full md:w-1/3 space-y-4">
+                        <div class="border-2 border-gem-green p-4 rounded-lg text-center shadow">
+                            <h3 class="font-bold text-gem-green">LMS (Moodle, Canvas)</h3>
+                            <p class="text-sm">Asisten grading otomatis, pembuat kuis instan.</p>
+                        </div>
+                        <div class="border-2 border-gem-green p-4 rounded-lg text-center shadow">
+                            <h3 class="font-bold text-gem-green">Platform Komunikasi (Slack)</h3>
+                            <p class="text-sm">Chatbot edukatif penjawab pertanyaan siswa 24/7.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="text-gem-slate text-center p-6 bg-gem-yellow rounded-full shadow-xl">
+                        <span class="text-3xl font-bold">Gemini API</span>
+                    </div>
+
+                    <div class="w-full md:w-1/3 space-y-4">
+                        <div class="border-2 border-gem-green p-4 rounded-lg text-center shadow">
+                            <h3 class="font-bold text-gem-green">Aplikasi Konten (Articulate)</h3>
+                            <p class="text-sm">Penyusun naskah video pembelajaran & simulasi.</p>
+                        </div>
+                        <div class="border-2 border-gem-green p-4 rounded-lg text-center shadow">
+                            <h3 class="font-bold text-gem-green">Alat Kustom Anda</h3>
+                            <p class="text-sm">Membangun alat pembelajaran adaptif yang unik.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center text-sm text-gray-500 mt-12 py-6 border-t border-gray-300">
+            <p>Gemini adalah alat multimodal yang memberdayakan personalisasi dan efisiensi dalam desain pembelajaran.</p>
+            <p class="mt-1">Gunakan secara etis dan selalu pertahankan peran pendidik sebagai pengawas akhir.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+
+            const wrapLabel = (label) => {
+                const maxLength = 16;
+                if (typeof label !== 'string' || label.length <= maxLength) {
+                    return label;
+                }
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + ' ' + word).trim().length > maxLength && currentLine.length > 0) {
+                        lines.push(currentLine);
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                }
+                if (currentLine.length > 0) {
+                    lines.push(currentLine);
+                }
+                return lines;
+            };
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+            
+            const commonTooltipOptions = {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            };
+
+            const scalabilityCtx = document.getElementById('scalabilityChart')?.getContext('2d');
+            if (scalabilityCtx) {
+                new Chart(scalabilityCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Nano (Perangkat)', 'Pro (Tugas Umum)', 'Ultra (Kompleksitas Tinggi)'],
+                        datasets: [{
+                            label: 'Skala Kemampuan',
+                            data: [30, 70, 100],
+                            backgroundColor: [
+                                '#90BE6D', 
+                                '#F8961E', 
+                                '#F94144'  
+                            ],
+                            borderWidth: 0
+                        }]
+                    },
+                    options: {
+                        indexAxis: 'y',
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                display: false
+                            },
+                            tooltip: {
+                                callbacks: {
+                                    title: tooltipTitleCallback
+                                }
+                            }
+                        },
+                        scales: {
+                            x: {
+                                display: false,
+                            },
+                            y: {
+                                ticks: {
+                                    font: {
+                                        size: 11
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const featuresRadarCtx = document.getElementById('featuresRadarChart')?.getContext('2d');
+            if (featuresRadarCtx) {
+                new Chart(featuresRadarCtx, {
+                    type: 'radar',
+                    data: {
+                        labels: [
+                            wrapLabel('Multimodalitas'),
+                            wrapLabel('Pemahaman Kode'),
+                            wrapLabel('Grounding (Info Real-time)'),
+                            wrapLabel('In-Context Learning')
+                        ],
+                        datasets: [
+                            {
+                                label: 'Relevansi Pendidik',
+                                data: [9, 7, 8, 10],
+                                fill: true,
+                                backgroundColor: 'rgba(249, 65, 68, 0.2)',
+                                borderColor: '#F94144',
+                                pointBackgroundColor: '#F94144',
+                                pointBorderColor: '#fff',
+                                pointHoverBackgroundColor: '#fff',
+                                pointHoverBorderColor: '#F94144'
+                            },
+                            {
+                                label: 'Dampak pada Siswa',
+                                data: [8, 9, 7, 8],
+                                fill: true,
+                                backgroundColor: 'rgba(67, 170, 139, 0.2)',
+                                borderColor: '#43AA8B',
+                                pointBackgroundColor: '#43AA8B',
+                                pointBorderColor: '#fff',
+                                pointHoverBackgroundColor: '#fff',
+                                pointHoverBorderColor: '#43AA8B'
+                            }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            tooltip: {
+                                callbacks: {
+                                    title: tooltipTitleCallback
+                                }
+                            }
+                        },
+                        scales: {
+                            r: {
+                                beginAtZero: true,
+                                max: 10,
+                                pointLabels: {
+                                    font: {
+                                        size: 10
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
